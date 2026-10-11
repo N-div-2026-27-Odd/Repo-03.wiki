@@ -110,7 +110,7 @@ To design a safe, and semi-automatic puja machine that performs synchronized aar
 
 
 
-## 1.8 Problem Definition Version 1.3
+## 1.8 Problem Definition Version 
 
 To design a lightweight, stable, and semi-automatic puja machine under Rs 4000 equipped with simple start/stop user controls. The system must execute a synchronized ritual by performing an automated circular aarti using heat-resistant materials, dispensing flowers at designated times without jamming, mechanically ringing a physical bell, and playing pre-recorded devotional mantras.
 
