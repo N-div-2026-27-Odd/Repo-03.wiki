@@ -68,7 +68,7 @@
 
 
 
-## 1.4 Problem Definition Version 1.1
+## Problem Definition Version 1.1
 
 To design a safe, semi-automatic puja machine that performs synchronized aarti, flower dispensing, bell ringing with audio mantras and it should be portable and user friendly.
 
@@ -78,7 +78,6 @@ To design a safe, semi-automatic puja machine that performs synchronized aarti, 
 
 
 
-Table 4: Constraints identified
 
 | Sl.No | Constraints |
 | :--- | :--- |
@@ -96,7 +95,7 @@ Table 4: Constraints identified
 To design a safe, and semi-automatic puja machine that performs synchronized aarti using heat-resistant materials, jam-free flower dispensing, and bell ringing with audio mantras, while maintaining a simple and highly stable design to prevent tipping, it should be portable and user friendly.
 
 
-## 1.7 Establish Functions
+## 3.5 Establish Functions
 
 
 
